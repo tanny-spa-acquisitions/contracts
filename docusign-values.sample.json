@@ -1,0 +1,20 @@
+{
+  "ds_seller_business_address_summary": "123 Main Street, Albany, NY 12207",
+  "ds_seller_phone_email": "(555) 555-5555 / sales@example.com",
+  "ds_buyer_residence_address": "456 Buyer Road, Albany, NY 12205",
+  "ds_buyer_installation_address": "456 Buyer Road, Albany, NY 12205",
+  "ds_spa_make": "Hot Spring",
+  "ds_spa_model": "Envoy",
+  "ds_spa_serial": "HS-123456",
+  "ds_first_payment_due_date": "05/01/2026",
+  "ds_buyer_signature_address": "456 Buyer Road, Albany, NY 12205",
+  "ds_buyer_delivery_email": "buyer@example.com",
+  "ds_seller_signature_business_address": "123 Main Street, Albany, NY 12207",
+  "ds_seller_name_title": "John Smith, Manager",
+  "ds_cancel_copy1_transaction_date": "03/24/2026",
+  "ds_cancel_copy1_seller_address": "123 Main Street, Albany, NY 12207",
+  "ds_cancel_copy1_deadline": "03/27/2026",
+  "ds_cancel_copy2_transaction_date": "03/24/2026",
+  "ds_cancel_copy2_seller_address": "123 Main Street, Albany, NY 12207",
+  "ds_cancel_copy2_deadline": "03/27/2026"
+}
